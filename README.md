@@ -182,4 +182,4 @@ You are responsible for the commands you run and the access you give to others o
 
 ## Support
 
-If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
+❤️ If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
