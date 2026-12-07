@@ -179,3 +179,7 @@ See [Third-party notices](LICENSE.md) for the bundled components’ copyright no
 Use ssh-vita at your own risk. This software is provided “as is,” without warranty of any kind. I (ToastedFrog2) am not responsible for damage to your device, a bricked or unbootable system, lost or corrupted files or saves, account restrictions, or other loss resulting from the use or misuse of this software, third-party tools, scripts, or AI agents connected to it.
 
 You are responsible for the commands you run and the access you give to others or to automated tools. Back up important data before making changes. Safe memory mode and other checks reduce some risks but do not guarantee that an operation is safe or that recovery will be possible.
+
+## Support
+
+If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
